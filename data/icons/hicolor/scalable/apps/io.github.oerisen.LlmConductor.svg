@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="baton" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- GNOME HIG Squircle Tile -->
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Graceful Motion Trail -->
+  <path d="M 32 38 C 52 44, 72 22, 92 31 C 102 36, 98 54, 86 62"
+        fill="none" stroke="url(#baton)" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Conducting Baton -->
+  <g filter="url(#glow)">
+    <line x1="34" y1="62" x2="98" y2="33" stroke="url(#baton)" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 27 65.5 L 47 56.5" stroke="#38BDF8" stroke-width="8.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Harmonic Neural Wave Arc -->
+  <path d="M 31 92 Q 44 68, 64 76 T 97 92"
+        fill="none" stroke="url(#wave)" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+  <path d="M 31 92 Q 48 96, 64 76 T 97 92"
+        fill="none" stroke="url(#wave)" stroke-width="2.0" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Three Interconnected Nodes -->
+  <g filter="url(#glow)">
+    <circle cx="31" cy="92" r="10" fill="none" stroke="#38BDF8" stroke-width="1.8" opacity="0.5"/>
+    <circle cx="31" cy="92" r="5.5" fill="#38BDF8"/>
+
+    <circle cx="64" cy="76" r="11" fill="none" stroke="#2DD4BF" stroke-width="1.8" opacity="0.55"/>
+    <circle cx="64" cy="76" r="6" fill="#2DD4BF"/>
+
+    <circle cx="97" cy="92" r="10" fill="none" stroke="#34D399" stroke-width="1.8" opacity="0.5"/>
+    <circle cx="97" cy="92" r="5.5" fill="#34D399"/>
+  </g>
+</svg>

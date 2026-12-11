@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.oerisen.LlmConductor</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <developer id="io.github.oerisen">
+    <name>İbrahim Özgür ERİŞEN</name>
+  </developer>
+  <name>LLM Conductor</name>
+  <summary>llama-server, Strata ve PolyStrata için GNOME HIG uyumlu çoklu-LLM orkestratörü</summary>
+  <description>
+    <p>
+      LLM Conductor; llama.cpp (llama-server), Strata ve PolyStrata çıkarım sunucularını
+      Hugging Face uyumlu olarak aynı anda veya yönlendirici (router) modunda çalıştırmak,
+      sunucu başına GPU ataması ve güncel git parametrelerini yönetmek için tasarlanmış
+      GTK4 ve Libadwaita tabanlı bir masaüstü uygulamasıdır.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.oerisen.LlmConductor.desktop</launchable>
+  <icon type="stock">io.github.oerisen.LlmConductor</icon>
+  <url type="homepage">https://github.com/oerisen/llm-conductor</url>
+  <url type="bugtracker">https://github.com/oerisen/llm-conductor/issues</url>
+  <url type="donation">https://fonzip.com/cydd/genel-bagis</url>
+  <content_rating type="oars-1.1" />
+</component>

@@ -1,0 +1,122 @@
+LLM Conductor
+Copyright 2026 İbrahim Özgür ERİŞEN (https://github.com/oerisen)
+
+Bu yazılım, Apache License 2.0 kapsamında dağıtılmaktadır.
+Apache License 2.0 Bölüm 4(d) uyarınca bu NOTICE dosyasındaki bildirimler
+türev çalışmalarda okunabilir biçimde korunmalıdır.
+
+================================================================================
+[TR] TÜRKÇE (Türkiye ve Kuzey Kıbrıs)
+================================================================================
+Proje Sahibi, Fikir, Mimari Yönlendirme ve Bakım:
+  İbrahim Özgür ERİŞEN (https://github.com/oerisen)
+
+Kod Yazarı:
+  Gemini (Google) — proje sahibinin mimari yönlendirmesi ve denetimi altında yazılmıştır.
+
+Gönüllü Bağış Çağrısı:
+  LLM Conductor tamamen ücretsiz ve açık kaynaklıdır; proje sahibi kişisel bağış
+  kabul etmez. Yazılımı faydalı bulduysanız ve destek olmak isterseniz, eğitimde
+  fırsat eşitliği için çalışan aşağıdaki iki kurumdan birine gönüllü bağış
+  yapabilirsiniz:
+  - Çağdaş Yaşamı Destekleme Derneği (ÇYDD): https://fonzip.com/cydd/genel-bagis
+  - Darüşşafaka Cemiyeti: https://www.darussafaka.org/en/donation/donation
+
+  Bağış yaparken açıklama kısmına "LLM Conductor" yazılım adını eklemeniz,
+  bu projenin eğitime sağladığı katkıyı görünür kılacaktır.
+
+================================================================================
+[AZ] AZƏRBAYCAN TÜRKCƏSİ (Azərbaycan)
+================================================================================
+Layihə Sahibi, İdeya, Memarlıq Yönləndirməsi və Dəstək:
+  İbrahim Özgür ERİŞEN (https://github.com/oerisen)
+
+Kod Müəllifi:
+  Gemini (Google) — layihə sahibinin memarlıq yönləndirməsi və nəzarəti altında yazılıb.
+
+Könüllü İanə Çağırışı:
+  LLM Conductor tamamilə pulsuz və açıq mənbəli proqramdır; layihə sahibi şəxsi
+  ianə qəbul etmir. Proqramı faydalı hesab edirsinizsə, təhsildə bərabər imkanlar
+  yaradan aşağıdakı iki qurumdan birinə könüllü ianə edə bilərsiniz:
+  - Çağdaş Yaşamı Destekleme Derneği (ÇYDD): https://fonzip.com/cydd/genel-bagis
+  - Darüşşafaka Cemiyeti: https://www.darussafaka.org/en/donation/donation
+
+  İanə edərkən qeyd bölməsinə "LLM Conductor" proqramının adını yazmağınız xahiş olunur.
+
+================================================================================
+[BA] БАШҠОРТСА (Başkurt Türkçesi)
+================================================================================
+Проект хужаһы, идея, архитектура йүнәлеше һәм ярҙам:
+  İbrahim Özgür ERİŞEN (https://github.com/oerisen)
+
+Код авторы:
+  Gemini (Google) — проект хужаһының архитектура йүнәлеше һәм күҙәтеүе аҫтында яҙылған.
+
+Ирекле хәйриә ярҙамы:
+  LLM Conductor тулыһынса бушлай һәм асыҡ сығанаҡлы программа; проект хужаһы
+  шәхси хәйриә ҡабул итмәй. Әгәр программа файҙалы булһа, белем алыуҙа тигеҙ
+  мөмкинлектәр тыуҙырған түбәндәге ике ойошманың береһенә ирекле ярҙам ебәрә
+  алаһығыҙ:
+  - Çağdaş Yaşamı Destekleme Derneği (ÇYDD): https://fonzip.com/cydd/genel-bagis
+  - Darüşşafaka Cemiyeti: https://www.darussafaka.org/en/donation/donation
+
+  Ярҙам ебәргәндә иҫкәрмә өлөшөнә "LLM Conductor" программаһының исемен яҙыуығыҙҙы үтенәбеҙ.
+
+================================================================================
+[EN] ENGLISH
+================================================================================
+Project Owner, Concept, Architectural Direction & Maintenance:
+  İbrahim Özgür ERİŞEN (https://github.com/oerisen)
+
+Code Author:
+  Gemini (Google) — authored under the architectural direction and supervision of the project owner.
+
+Voluntary Donation Notice:
+  LLM Conductor is completely free and open-source software; the project owner
+  does not accept personal donations. If you find this software useful and wish
+  to support it, you may voluntarily donate to either of the following
+  educational charities supporting equal opportunity in education:
+  - Çağdaş Yaşamı Destekleme Derneği (ÇYDD): https://fonzip.com/cydd/genel-bagis
+  - Darüşşafaka Society (Darüşşafaka Cemiyeti): https://www.darussafaka.org/en/donation/donation
+
+  When donating, please mention the software name "LLM Conductor" in the
+  donation note/description.
+
+================================================================================
+[RU] РУССКИЙ
+================================================================================
+Владелец проекта, идея, архитектурное руководство и сопровождение:
+  İbrahim Özgür ERİŞEN (https://github.com/oerisen)
+
+Автор кода:
+  Gemini (Google) — написано под архитектурным руководством и контролем владельца проекта.
+
+Добровольные пожертвования:
+  LLM Conductor — полностью бесплатное программное обеспечение с открытым
+  исходным кодом; владелец проекта не принимает личные пожертвования. Если
+  программа оказалась для вас полезной, вы можете добровольно поддержать одну
+  из следующих благотворительных образовательных организаций:
+  - Çağdaş Yaşamı Destekleme Derneği (ÇYDD): https://fonzip.com/cydd/genel-bagis
+  - Общество Дарюшшафака (Darüşşafaka Cemiyeti): https://www.darussafaka.org/en/donation/donation
+
+  Пожалуйста, укажите название программы «LLM Conductor» в комментарии к пожертвованию.
+
+================================================================================
+[ES] ESPAÑOL
+================================================================================
+Propietario del proyecto, idea, dirección arquitectónica y mantenimiento:
+  İbrahim Özgür ERİŞEN (https://github.com/oerisen)
+
+Autor del código:
+  Gemini (Google) — escrito bajo la dirección arquitectónica y supervisión del propietario del proyecto.
+
+Aviso de donación voluntaria:
+  LLM Conductor es software completamente gratuito y de código abierto; el
+  propietario del proyecto no acepta donaciones personales. Si consideras útil
+  este programa y deseas apoyarlo, puedes realizar una donación voluntaria a
+  cualquiera de las siguientes organizaciones educativas:
+  - Çağdaş Yaşamı Destekleme Derneği (ÇYDD): https://fonzip.com/cydd/genel-bagis
+  - Sociedad Darüşşafaka (Darüşşafaka Cemiyeti): https://www.darussafaka.org/en/donation/donation
+
+  Al realizar tu donación, por favor incluye el nombre del software "LLM Conductor"
+  en el concepto o descripción.

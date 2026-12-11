@@ -1,0 +1,10 @@
+/target/
+/flatpak/build-dir/
+/flatpak/vendor/
+/.flatpak-builder/
+/repo/
+*.log
+*.bak
+.DS_Store
+config.json
+generated-configs/

@@ -1,0 +1,56 @@
+app-id: io.github.oerisen.LlmConductor
+runtime: org.gnome.Platform
+runtime-version: '47'
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: llm-conductor
+
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --share=network
+  # GPU / DRM / Vulkan / Intel Level Zero aygıt erişimi
+  - --device=dri
+  # Ana sistemdeki ~/.local/bin/* (SYCL, CUDA, Vulkan, ROCm) ikililerini flatpak-spawn --host ile başlatmak için
+  - --talk-name=org.freedesktop.Flatpak
+  # ~/.local/bin sembolik bağları, ~/.config/llm-conductor üretilen JSON dosyaları ve yerel HF/Strata model dizinleri için
+  - --filesystem=home
+  - --filesystem=xdg-cache/huggingface:rw
+  - --filesystem=xdg-cache/llama.cpp:rw
+
+build-options:
+  append-path: /usr/lib/sdk/rust-stable/bin
+  env:
+    CARGO_HOME: /run/build/llm-conductor/cargo
+
+modules:
+  - name: llm-conductor
+    buildsystem: simple
+    build-commands:
+      - mkdir -p .cargo
+      - |
+        if [ -d flatpak/vendor ]; then
+          cat > .cargo/config.toml << 'EOF'
+        [source.crates-io]
+        replace-with = "vendored-sources"
+
+        [source.vendored-sources]
+        directory = "flatpak/vendor"
+        EOF
+          cargo build --release --offline
+        else
+          cargo build --release
+        fi
+      - install -Dm755 target/release/llm-conductor /app/bin/llm-conductor
+      - install -Dm644 data/io.github.oerisen.LlmConductor.desktop /app/share/applications/io.github.oerisen.LlmConductor.desktop
+      - install -Dm644 data/io.github.oerisen.LlmConductor.metainfo.xml /app/share/metainfo/io.github.oerisen.LlmConductor.metainfo.xml
+      - install -Dm644 data/icons/hicolor/scalable/apps/io.github.oerisen.LlmConductor.svg /app/share/icons/hicolor/scalable/apps/io.github.oerisen.LlmConductor.svg
+      - install -Dm644 data/icons/hicolor/128x128/apps/io.github.oerisen.LlmConductor.png /app/share/icons/hicolor/128x128/apps/io.github.oerisen.LlmConductor.png
+      - install -Dm644 data/icons/hicolor/256x256/apps/io.github.oerisen.LlmConductor.png /app/share/icons/hicolor/256x256/apps/io.github.oerisen.LlmConductor.png
+      - install -Dm644 data/icons/hicolor/512x512/apps/io.github.oerisen.LlmConductor.png /app/share/icons/hicolor/512x512/apps/io.github.oerisen.LlmConductor.png
+      - install -Dm644 data/icons/hicolor/symbolic/apps/io.github.oerisen.LlmConductor-symbolic.svg /app/share/icons/hicolor/symbolic/apps/io.github.oerisen.LlmConductor-symbolic.svg
+    sources:
+      - type: dir
+        path: ..

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=LLM Conductor
+GenericName=Yerel LLM Sunucu Yöneticisi
+Comment=llama-server, Strata ve PolyStrata için çoklu-LLM ve GPU başlatıcısı
+Exec=llm-conductor
+Icon=io.github.oerisen.LlmConductor
+Terminal=false
+Type=Application
+Categories=Development;Utility;GTK;GNOME;
+Keywords=LLM;llama.cpp;llama-server;Strata;PolyStrata;HuggingFace;GPU;GGUF;SYCL;Vulkan;
+StartupNotify=true
+StartupWMClass=io.github.oerisen.LlmConductor
